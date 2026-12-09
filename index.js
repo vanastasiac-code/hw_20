@@ -19,7 +19,7 @@ console.log(course['details']['duration']);
 
 course.students.push('Alex', 'Olha');
 
-course.isActive = 'false';
+course.isActive = false;
 
 course.price = '5000';
 
@@ -30,7 +30,7 @@ console.log(course);
 
 // Завдання 2. Об'єкт користувача
 const name = 'Anastasiia';
-const age = '22';
+const age = 22;
 const city = 'Lviv';
 const email = 'anastasiia@gmail.com';
 
@@ -125,7 +125,7 @@ for (const key in car) {
   }
 }
 
-console.log(car.hasOwnProperty(car.wheels));
+console.log(car.hasOwnProperty('wheels'));
 
 // Завдання 6. Налаштування властивостей об'єкта
 const account = {
